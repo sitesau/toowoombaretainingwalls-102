@@ -1,0 +1,18 @@
+{
+  "wheel_id": 129,
+  "structure": "umbrella",
+  "slug": "toowoombaretainingwalls-102",
+  "project": "retaining-walls-toowoomba-costs-t-102",
+  "parent_t1_ref": "toowoombaretainingwalls-001",
+  "node_role": "feeder",
+  "money_target": "toowoombaretainingwalls.com.au",
+  "primary_kw": "retaining walls toowoomba costs",
+  "intended_url": "https://sites-e470-2.web.app/retaining-walls-toowoomba-costs-t-102/",
+  "links": [
+    {
+      "target_url": "https://retaining-walls-toowoomba-t-150.surge.sh/",
+      "anchor": "retaining walls toowoomba",
+      "rel": "follow"
+    }
+  ]
+}
